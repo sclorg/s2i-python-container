@@ -178,7 +178,7 @@ file inside your source code repository.
 * **APP_MODULE**
 
     Used to run the application with Gunicorn, as documented
-    [here](http://docs.gunicorn.org/en/latest/run.html#gunicorn).
+    [here](https://gunicorn.org/run/#gunicorn).
     This variable specifies a WSGI callable with the pattern
     `MODULE_NAME:VARIABLE_NAME`, where `MODULE_NAME` is the full dotted path
     of a module, and `VARIABLE_NAME` refers to a WSGI callable inside the
@@ -203,7 +203,7 @@ file inside your source code repository.
 * **APP_CONFIG**
 
     Path to a valid Python file with a
-    [Gunicorn configuration](http://docs.gunicorn.org/en/latest/configure.html#configuration-file) file.
+    [Gunicorn configuration](https://gunicorn.org/configure/#configuration-file) file.
 
 * **DISABLE_MIGRATE**
 
@@ -279,7 +279,7 @@ file inside your source code repository.
 * **WEB_CONCURRENCY**
 
     Set this to change the default setting for the number of
-    [workers](http://docs.gunicorn.org/en/stable/settings.html#workers). By
+    [workers](https://gunicorn.org/reference/settings/#workers). By
     default, this is set to the number of available cores times 2, capped
     at 12.
 
